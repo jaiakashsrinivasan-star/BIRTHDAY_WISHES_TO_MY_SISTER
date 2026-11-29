@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Dharshini ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --ink:#24182d;
+ --cream:#fffaf5;
+ --blush:#edb6cc;
+ --rose:#b95d85;
+ --lavender:#a89ad7;
+ --gold:#f1c27d;
+ --glass:rgba(255,255,255,.72);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:
+  radial-gradient(circle at 12% 15%,rgba(255,198,220,.75),transparent 20rem),
+  radial-gradient(circle at 88% 28%,rgba(177,166,220,.45),transparent 24rem),
+  linear-gradient(145deg,#fffaf7 0%,#f8edf4 48%,#edf0fa 100%);
+ color:var(--ink);
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+body::before{
+ content:"";
+ position:fixed;inset:0;z-index:-2;pointer-events:none;
+ background-image:
+  radial-gradient(circle,rgba(185,93,133,.18) 1px,transparent 1.5px),
+  radial-gradient(circle,rgba(168,154,215,.16) 1px,transparent 1.5px);
+ background-size:38px 38px,52px 52px;
+ background-position:0 0,18px 24px;
+}
+#stars{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none;opacity:.32}
+section{
+ min-height:100svh;padding:90px 7%;
+ display:flex;align-items:center;justify-content:center;
+ flex-direction:column;text-align:center;
+ position:relative;
+}
+section:not(.hero)::before{
+ content:"";position:absolute;top:7%;left:50%;
+ width:70px;height:1px;transform:translateX(-50%);
+ background:linear-gradient(90deg,transparent,var(--blush),transparent);
+}
+.eyebrow{
+ color:var(--rose);letter-spacing:.38em;
+ font-size:11px;font-weight:600;text-transform:uppercase;
+}
+h1,h2{font-family:'Playfair Display',serif;font-weight:600}
+.hero h1{
+ font-size:clamp(58px,10vw,112px);
+ line-height:.98;margin:22px 0 28px;
+ letter-spacing:-.055em;
+ background:linear-gradient(135deg,#4b2c4e 12%,#b95d85 58%,#7770a8);
+ color:transparent;background-clip:text;
+ filter:drop-shadow(0 12px 30px rgba(185,93,133,.12));
+}
+.hero p{
+ color:#68586b;max-width:550px;line-height:2;
+ font-size:clamp(14px,1.5vw,16px);
+}
+.script{
+ font-family:'Great Vibes',cursive;
+ color:var(--rose);font-size:clamp(38px,6vw,62px);
+ line-height:1.15;
+}
+.btn{
+ margin-top:38px;padding:16px 32px;
+ border:1px solid rgba(185,93,133,.28);border-radius:999px;
+ background:rgba(255,255,255,.62);color:var(--ink);
+ cursor:pointer;font-family:inherit;font-size:12px;
+ font-weight:600;letter-spacing:.12em;
+ box-shadow:0 12px 35px rgba(137,90,118,.12);
+ transition:.35s ease;
+}
+.btn:hover{
+ background:var(--rose);color:white;
+ transform:translateY(-5px);
+ box-shadow:0 18px 38px rgba(185,93,133,.24);
+}
+.scroll{
+ margin-top:64px;color:#9a8697;font-size:10px;
+ letter-spacing:.35em;animation:float 2.2s ease-in-out infinite;
+}
+@keyframes float{50%{transform:translateY(9px)}}
+
+.scroll-reveal{
+ opacity:0;
+ transform:translateY(28px);
+ transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.25,1);
+ transition-delay:var(--reveal-delay,0ms);
+}
+.scroll-reveal.revealed{opacity:1;transform:translateY(0)}
+
+.glass{
+ background:var(--glass);
+ border:1px solid rgba(185,93,133,.14);
+ backdrop-filter:blur(18px);
+ border-radius:32px;padding:48px;
+ width:min(720px,100%);
+ box-shadow:0 24px 70px rgba(101,78,105,.13);
+}
+h2{font-size:clamp(38px,6vw,58px);margin:16px 0}
+.description{color:#746779;line-height:2;font-size:14px}
+
+.envelope{
+ width:210px;height:140px;
+ margin:42px auto;position:relative;
+ background:linear-gradient(145deg,#b95d85,#d78fa9);
+ cursor:pointer;border-radius:8px;
+ box-shadow:0 18px 35px rgba(185,93,133,.22);
+ transition:.4s;
+}
+.envelope:hover{transform:translateY(-6px) rotate(-1deg)}
+.envelope:before{
+ content:"";position:absolute;top:0;left:0;
+ border-left:105px solid transparent;
+ border-right:105px solid transparent;
+ border-top:78px solid #f4c3d4;
+ transform-origin:top;transition:.5s;z-index:2;
+}
+.envelope:after{
+ content:"♥";position:absolute;top:49px;left:94px;
+ color:#fff;font-size:26px;z-index:3;
+}
+.envelope.open:before{transform:rotateX(180deg)}
+.letter{
+ display:none;background:#fffdf9;color:#4c354e;
+ padding:34px;border-radius:18px;
+ text-align:left;line-height:2;margin-top:22px;
+ box-shadow:inset 0 0 0 1px rgba(185,93,133,.1);
+ animation:appear .8s;
+}
+.letter.show{display:block}
+@keyframes appear{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+.grid{
+ display:grid;grid-template-columns:repeat(3,1fr);
+ gap:18px;width:min(920px,100%);margin-top:38px;
+}
+.memory{
+ padding:34px 22px;border-radius:24px;
+ background:rgba(255,255,255,.66);
+ border:1px solid rgba(185,93,133,.12);
+ box-shadow:0 15px 40px rgba(101,78,105,.08);
+ transition:.4s ease;
+}
+.memory:hover{
+ transform:translateY(-9px);
+ border-color:rgba(185,93,133,.28);
+ box-shadow:0 22px 45px rgba(185,93,133,.14);
+}
+.memory span{font-size:36px}
+.memory h3{font-family:'Playfair Display';margin:16px 0 10px;color:#513653}
+.memory p{font-size:12px;color:#7a6c7d;line-height:1.8}
+
+.wish{
+ display:flex;align-items:center;gap:18px;
+ text-align:left;padding:20px 22px;
+ margin:12px 0;border-radius:18px;
+ background:rgba(255,255,255,.58);
+ border:1px solid rgba(185,93,133,.11);
+ box-shadow:0 10px 28px rgba(101,78,105,.06);
+ transition:.3s;
+}
+.wish:hover{transform:translateX(8px);background:#fff}
+.wish span{font-size:28px}
+.wish p{font-size:13px;color:#655969;line-height:1.8}
+
+.memory-timeline{
+ width:min(850px,100%);
+ margin-top:38px;
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+}
+.moment{
+ position:relative;min-height:220px;
+ display:flex;flex-direction:column;justify-content:flex-end;
+ padding:24px;border-radius:28px;
+ overflow:hidden;text-align:left;
+ background:linear-gradient(145deg,rgba(255,255,255,.82),rgba(242,221,232,.72));
+ border:1px solid rgba(185,93,133,.13);
+ box-shadow:0 18px 45px rgba(101,78,105,.09);
+ transition:.4s ease;
+}
+.moment::before{
+ content:"";position:absolute;top:-38px;right:-28px;
+ width:150px;height:150px;border-radius:50%;
+ background:linear-gradient(145deg,#dca5ba,#aaa3d2);
+ opacity:.22;
+}
+.moment:nth-child(2){transform:translateY(24px)}
+.moment:hover{transform:translateY(-8px)}
+.moment:nth-child(2):hover{transform:translateY(16px)}
+.moment span{
+ position:relative;font-family:'Great Vibes',cursive;
+ font-size:40px;color:var(--rose);
+}
+.moment h3{position:relative;font-family:'Playfair Display';font-size:23px;margin:8px 0}
+.moment p{position:relative;color:#756779;font-size:12px;line-height:1.8}
+
+.promise-grid{
+ width:min(900px,100%);
+ margin-top:36px;
+ display:grid;
+ grid-template-columns:repeat(4,1fr);
+ gap:14px;
+}
+.promise{
+ min-height:190px;padding:26px 16px;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ border-radius:24px;
+ background:rgba(255,255,255,.62);
+ border:1px solid rgba(185,93,133,.12);
+ box-shadow:0 14px 38px rgba(101,78,105,.07);
+ transition:.35s;
+}
+.promise:hover{transform:translateY(-8px) rotate(.5deg);background:#fff}
+.promise span{font-size:34px;margin-bottom:14px}
+.promise h3{font-family:'Playfair Display';font-size:17px;margin-bottom:8px}
+.promise p{color:#7a6c7d;font-size:11px;line-height:1.7}
+
+.birthday-quote{
+ width:min(760px,100%);
+ margin-top:30px;padding:40px 45px;
+ border-radius:30px;
+ background:linear-gradient(135deg,rgba(185,93,133,.09),rgba(168,154,215,.12));
+ border:1px solid rgba(185,93,133,.14);
+}
+.birthday-quote .script{margin-bottom:12px}
+.birthday-quote p{color:#66566a;line-height:2;font-size:14px}
+
+.gift{
+ width:150px;height:150px;margin-top:32px;
+ display:grid;place-items:center;font-size:82px;
+ cursor:pointer;border-radius:50%;
+ background:rgba(255,255,255,.7);
+ border:1px solid rgba(185,93,133,.16);
+ box-shadow:0 20px 50px rgba(185,93,133,.16);
+ transition:.5s;
+}
+.gift:hover{transform:rotate(-7deg) scale(1.08);box-shadow:0 25px 55px rgba(185,93,133,.24)}
+#giftMessage{display:none;margin-top:30px;line-height:2}
+footer{
+ padding:38px 15px;text-align:center;
+ color:#8d7c8c;font-size:11px;
+ border-top:1px solid rgba(185,93,133,.1);
+ background:rgba(255,255,255,.28);
+}
+footer strong{color:var(--rose)}
+
+.navbar{
+ position:fixed;top:18px;left:50%;z-index:50;
+ transform:translateX(-50%);
+ width:min(760px,calc(100% - 32px));height:54px;
+ display:flex;align-items:center;justify-content:space-between;
+ padding:7px 8px 7px 18px;border-radius:999px;
+ background:rgba(255,252,249,.82);
+ border:1px solid rgba(185,93,133,.12);
+ box-shadow:0 12px 35px rgba(101,78,105,.12);
+ backdrop-filter:blur(18px);
+}
+.nav-brand{
+ color:var(--rose);font-family:'Great Vibes',cursive;
+ font-size:25px;text-decoration:none;white-space:nowrap;
+}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-links a{
+ padding:10px 11px;border-radius:999px;
+ color:#716675;text-decoration:none;
+ font-size:10px;font-weight:600;letter-spacing:.08em;
+ text-transform:uppercase;transition:.25s;
+}
+.nav-links a:hover{
+ background:rgba(185,93,133,.1);color:var(--rose);
+}
+.nav-links a:last-child{
+ background:var(--rose);color:white;
+ padding-inline:14px;
+}
+section[id]{scroll-margin-top:90px}
+
+.lock-screen{
+ position:fixed;inset:0;z-index:100;
+ display:flex;align-items:center;justify-content:center;
+ padding:24px;text-align:center;
+ background:
+  radial-gradient(circle at 20% 20%,rgba(237,182,204,.55),transparent 25rem),
+  radial-gradient(circle at 80% 75%,rgba(168,154,215,.45),transparent 24rem),
+  linear-gradient(145deg,#fffaf7,#f7edf4 55%,#edf0fa);
+ transition:opacity .6s ease,visibility .6s ease;
+}
+.lock-screen.hidden{
+ opacity:0;visibility:hidden;pointer-events:none;
+}
+.lock-card{
+ width:min(620px,100%);
+ padding:48px 38px;border-radius:32px;
+ background:rgba(255,255,255,.72);
+ border:1px solid rgba(185,93,133,.16);
+ box-shadow:0 28px 80px rgba(101,78,105,.16);
+ backdrop-filter:blur(18px);
+}
+.lock-icon{
+ width:88px;height:88px;margin:0 auto 22px;
+ display:grid;place-items:center;border-radius:50%;
+ background:rgba(185,93,133,.1);
+ font-size:42px;
+ box-shadow:inset 0 0 0 1px rgba(185,93,133,.12);
+}
+.lock-card h1{
+ font-family:'Playfair Display',serif;
+ font-size:clamp(38px,7vw,62px);
+ color:#503653;line-height:1.05;
+}
+.lock-card .script{font-size:clamp(30px,5vw,46px);margin:12px 0 18px}
+.unlock-date{
+ color:var(--rose);font-size:12px;font-weight:600;
+ letter-spacing:.2em;text-transform:uppercase;
+}
+.countdown{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ gap:10px;margin-top:30px;
+}
+.time-box{
+ padding:17px 8px;border-radius:18px;
+ background:rgba(255,255,255,.75);
+ border:1px solid rgba(185,93,133,.12);
+}
+.time-box strong{
+ display:block;font-family:'Playfair Display',serif;
+ font-size:clamp(28px,6vw,42px);color:#503653;
+}
+.time-box span{
+ display:block;margin-top:4px;color:#817383;
+ font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+}
+@media(max-width:650px){
+ section{padding:72px 6%}
+ .navbar{
+  top:10px;width:calc(100% - 20px);height:50px;
+  padding:6px 7px 6px 12px;
+ }
+ .nav-brand{font-size:21px}
+ .nav-links{max-width:73%;overflow-x:auto;justify-content:flex-end}
+ .nav-links::-webkit-scrollbar{display:none}
+ .nav-links a{padding:9px 8px;font-size:9px;white-space:nowrap}
+ .lock-card{padding:36px 16px;border-radius:24px}
+ .countdown{gap:6px}
+ .time-box{padding:14px 4px;border-radius:14px}
+ .grid{grid-template-columns:1fr}
+ .memory-timeline{grid-template-columns:1fr}
+ .moment:nth-child(2),.moment:nth-child(2):hover{transform:none}
+ .promise-grid{grid-template-columns:repeat(2,1fr)}
+ .birthday-quote{padding:28px 20px}
+ .glass{padding:28px 18px;border-radius:24px}
+ .hero h1{font-size:54px}
+ .envelope{transform:scale(.9)}
+ .wish:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ .scroll{animation:none}
+ .scroll-reveal{opacity:1;transform:none;transition:none}
+}
+</style>
+</head>
+
+<body>
+<canvas id="stars"></canvas>
+
+<div class="lock-screen" id="lockScreen" role="dialog" aria-modal="true" aria-label="Birthday website countdown">
+ <div class="lock-card">
+  <div class="lock-icon">🔒</div>
+  <h1>A Surprise Is Waiting</h1>
+  <div class="script">For Dharshini</div>
+  <div class="unlock-date">Opens 22 November 2027 • 12:00 AM IST</div>
+  <div class="countdown" aria-live="polite">
+   <div class="time-box"><strong id="days">00</strong><span>Days</span></div>
+   <div class="time-box"><strong id="hours">00</strong><span>Hours</span></div>
+   <div class="time-box"><strong id="minutes">00</strong><span>Minutes</span></div>
+   <div class="time-box"><strong id="seconds">00</strong><span>Seconds</span></div>
+  </div>
+ </div>
+</div>
+
+<nav class="navbar" aria-label="Birthday page navigation">
+ <a class="nav-brand" href="#home">Dharshini</a>
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#letter">Letter</a>
+  <a href="#special">Special</a>
+  <a href="#wishes">Wishes</a>
+  <a href="#gift">Gift</a>
+ </div>
+</nav>
+
+<!-- SCENE 1 -->
+<section class="hero" id="home">
+ <div class="eyebrow">A little universe made just for you</div>
+ <h1>Happy Birthday<br>Dharshini</h1>
+ <div class="script">You are one of a kind ✨</div>
+ <p>
+ Today, the stars shine a little brighter,
+ because someone incredibly special deserves
+ a beautiful celebration.
+ </p>
+ <button class="btn" onclick="goTo('letter')">ENTER YOUR SURPRISE ✦</button>
+ <div class="scroll">SCROLL TO DISCOVER ↓</div>
+</section>
+
+<!-- SCENE 2 -->
+<section id="letter">
+ <div class="glass">
+  <div class="eyebrow">A message from my heart</div>
+  <h2>A Letter For You</h2>
+  <p class="description">There is something special waiting inside this envelope.</p>
+
+  <div class="envelope" id="envelope" onclick="openLetter()"></div>
+  <p class="description">Tap the envelope to open your letter ❤️</p>
+
+  <div class="letter" id="letterText">
+   <h2 style="color:#9c5982;font-size:32px">Dear Dharshini,</h2>
+   You are not just my sister, you are an important
+   part of my life. Thank you for all the little
+   moments, memories, laughter and happiness.
+
+   <br><br>
+   May your life be filled with beautiful opportunities,
+   endless happiness and wonderful achievements.
+
+   <br><br>
+   Never stop dreaming, never stop smiling and always
+   believe in yourself.
+
+   <br><br>
+   With lots of love,<br>
+   <strong>Jai Akash ❤️</strong>
+  </div>
+ </div>
+</section>
+
+<!-- SCENE 3 -->
+<section id="special">
+ <div class="eyebrow">A few little reminders</div>
+ <h2>Why You're Special</h2>
+ <p class="description">Three little things that make you wonderful.</p>
+
+ <div class="grid">
+  <div class="memory">
+   <span>🌸</span>
+   <h3>Your Kindness</h3>
+   <p>Your kindness makes ordinary moments feel special.</p>
+  </div>
+  <div class="memory">
+   <span>✨</span>
+   <h3>Your Dreams</h3>
+   <p>May every dream you have find its way into reality.</p>
+  </div>
+  <div class="memory">
+   <span>🦋</span>
+   <h3>Your Smile</h3>
+   <p>May you always have a thousand reasons to smile.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SCENE 4 -->
+<section id="wishes">
+ <div class="eyebrow">A collection of wishes</div>
+ <h2>My Wishes For You</h2>
+
+ <div style="width:min(650px,100%);margin-top:25px">
+  <div class="wish">
+   <span>🌷</span>
+   <p>May every new morning bring you fresh hope and happiness.</p>
+  </div>
+  <div class="wish">
+   <span>🌟</span>
+   <p>May you achieve everything you work hard for.</p>
+  </div>
+  <div class="wish">
+   <span>🦋</span>
+   <p>May you explore the world, discover new things and create wonderful memories.</p>
+  </div>
+  <div class="wish">
+   <span>💖</span>
+   <p>May you always be surrounded by people who care about you.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SCENE 5 -->
+<section id="moments">
+ <div class="eyebrow">Moments to treasure</div>
+ <h2>Little Chapters Of Joy</h2>
+ <p class="description">Every year with you adds a beautiful new page to the story.</p>
+
+ <div class="memory-timeline">
+  <div class="moment">
+   <span>01</span>
+   <h3>The Laughter</h3>
+   <p>For every silly joke and every moment that became a happy memory.</p>
+  </div>
+  <div class="moment">
+   <span>02</span>
+   <h3>The Memories</h3>
+   <p>For all the ordinary days that became special simply because you were there.</p>
+  </div>
+  <div class="moment">
+   <span>03</span>
+   <h3>The Future</h3>
+   <p>For the new adventures, dreams and beautiful surprises still waiting ahead.</p>
+  </div>
+ </div>
+</section>
+
+<!-- SCENE 6 -->
+<section id="promises">
+ <div class="eyebrow">My birthday promise</div>
+ <h2>For Your Year Ahead</h2>
+
+ <div class="promise-grid">
+  <div class="promise">
+   <span>🌤️</span>
+   <h3>More Happiness</h3>
+   <p>May your days feel lighter and brighter.</p>
+  </div>
+  <div class="promise">
+   <span>🚀</span>
+   <h3>More Progress</h3>
+   <p>May every small step take you closer to your dreams.</p>
+  </div>
+  <div class="promise">
+   <span>🌍</span>
+   <h3>More Adventures</h3>
+   <p>May life surprise you in wonderful ways.</p>
+  </div>
+  <div class="promise">
+   <span>💫</span>
+   <h3>More Magic</h3>
+   <p>May you notice beauty in every ordinary moment.</p>
+  </div>
+ </div>
+
+ <div class="birthday-quote">
+  <div class="script">Today is all about you</div>
+  <p>
+   May this birthday remind you how loved you are,
+   how special you make life feel, and how bright your future can be.
+  </p>
+ </div>
+</section>
+
+<!-- SCENE 7 -->
+<section id="gift">
+ <div class="eyebrow">One last surprise</div>
+ <h2>Your Birthday Gift</h2>
+ <p class="description">A little gift is waiting for you. Are you ready?</p>
+
+ <div class="gift" onclick="openGift()">🎁</div>
+
+ <div id="giftMessage">
+  <div class="script">Surprise, Dharshini!</div>
+  <h2 style="color:#edb6d5">You deserve the universe ❤️</h2>
+  <p class="description">
+   No gift can measure how special you are.
+   Keep shining, keep growing and keep being YOU!
+  </p>
+  <div style="font-size:40px;margin-top:25px">🎂 🎉 💐</div>
+ </div>
+</section>
+
+<!-- FINAL SCENE -->
+<section>
+ <div class="eyebrow">Until all the stars fade</div>
+ <div style="font-size:65px">🌙</div>
+ <h2 style="font-size:clamp(42px,8vw,80px)">
+  Happy Birthday
+ </h2>
+ <div class="script">Dear Dharshini</div>
+ <p class="description" style="margin-top:25px">
+  A sister like you makes life more beautiful.
+  Here's to another wonderful year!
+ </p>
+ <button class="btn" onclick="location.reload()">↻ EXPERIENCE AGAIN</button>
+</section>
+
+<footer>
+ MADE WITH <strong>♥</strong> BY JAI AKASH
+ <br><br>
+ A little website, with a lot of love.
+</footer>
+
+<script>
+// STAR BACKGROUND
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+let stars=[];
+
+function resize(){
+ canvas.width=innerWidth;
+ canvas.height=innerHeight;
+ stars=Array.from({length:130},()=>({
+  x:Math.random()*canvas.width,
+  y:Math.random()*canvas.height,
+  r:Math.random()*1.6,
+  a:Math.random(),
+  speed:Math.random()*.012+.003
+ }));
+}
+resize();
+window.addEventListener("resize",resize);
+
+function draw(){
+ ctx.clearRect(0,0,canvas.width,canvas.height);
+ stars.forEach(s=>{
+  s.a+=s.speed;
+  ctx.globalAlpha=.3+Math.abs(Math.sin(s.a))*.7;
+  ctx.fillStyle="#fff";
+  ctx.beginPath();
+  ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+  ctx.fill();
+ });
+ ctx.globalAlpha=1;
+ requestAnimationFrame(draw);
+}
+draw();
+
+// SCROLL
+function goTo(id){
+ document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+
+// SCROLL REVEALS
+const revealItems=document.querySelectorAll(
+ "section > *, .grid > *, .wish, .moment, .promise, .birthday-quote, footer"
+);
+revealItems.forEach((item,index)=>{
+ item.classList.add("scroll-reveal");
+ item.style.setProperty("--reveal-delay",`${(index%4)*90}ms`);
+});
+
+if("IntersectionObserver" in window){
+ const revealObserver=new IntersectionObserver((entries,observer)=>{
+  entries.forEach(entry=>{
+   if(entry.isIntersecting){
+    entry.target.classList.add("revealed");
+    observer.unobserve(entry.target);
+   }
+  });
+ },{threshold:.12,rootMargin:"0px 0px -35px 0px"});
+
+ revealItems.forEach(item=>revealObserver.observe(item));
+}else{
+ revealItems.forEach(item=>item.classList.add("revealed"));
+}
+
+// BIRTHDAY WEBSITE LOCK
+const unlockAt=new Date("2027-11-22T00:00:00+05:30").getTime();
+const lockScreen=document.getElementById("lockScreen");
+let lockTimer=null;
+
+function updateLock(){
+ const now=new Date();
+ const remaining=unlockAt-now.getTime();
+
+ if(remaining<=0){
+  lockScreen.classList.add("hidden");
+  if(lockTimer) clearInterval(lockTimer);
+  return;
+ }
+
+ const totalSeconds=Math.floor(remaining/1000);
+ const days=Math.floor(totalSeconds/86400);
+ const hours=Math.floor((totalSeconds%86400)/3600);
+ const minutes=Math.floor((totalSeconds%3600)/60);
+ const seconds=totalSeconds%60;
+
+ document.getElementById("days").textContent=String(days).padStart(2,"0");
+ document.getElementById("hours").textContent=String(hours).padStart(2,"0");
+ document.getElementById("minutes").textContent=String(minutes).padStart(2,"0");
+ document.getElementById("seconds").textContent=String(seconds).padStart(2,"0");
+}
+
+updateLock();
+lockTimer=setInterval(updateLock,1000);
+
+// LETTER
+function openLetter(){
+ document.getElementById("envelope").classList.add("open");
+ setTimeout(()=>{
+  document.getElementById("letterText").classList.add("show");
+ },450);
+}
+
+// GIFT
+function openGift(){
+ const msg=document.getElementById("giftMessage");
+ msg.style.display="block";
+ document.querySelector(".gift").innerHTML="💝";
+ confetti();
+}
+
+// CONFETTI
+function confetti(){
+ for(let i=0;i<100;i++){
+  const el=document.createElement("div");
+  el.innerHTML=["✨","💖","🌸","⭐","🎉"][Math.floor(Math.random()*5)];
+  el.style.cssText=`
+   position:fixed;left:${Math.random()*100}%;
+   top:-30px;font-size:${15+Math.random()*20}px;
+   z-index:20;pointer-events:none;
+   transition:transform ${2+Math.random()*2}s linear,opacity 3s;
+  `;
+  document.body.appendChild(el);
+  requestAnimationFrame(()=>{
+   el.style.transform=`translateY(${innerHeight+100}px) rotate(500deg)`;
+   el.style.opacity="0";
+  });
+  setTimeout(()=>el.remove(),4500);
+ }
+}
+
+</script>
+</body>
+</html>
